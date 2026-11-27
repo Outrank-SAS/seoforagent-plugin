@@ -1,0 +1,18 @@
+{
+  "name": "seoforagent",
+  "version": "1.0.0",
+  "description": "SEO data for coding agents via the hosted SEOforAgent MCP server: Google Search Console for every site you own, keyword research, live Google results, rank tracking, backlink gaps, and checks of whether ChatGPT, Perplexity, Gemini and Claude mention your brand, with a diagnosis of why not. Sign in with your SEOforAgent account on first connect.",
+  "author": {
+    "name": "Outrank SAS",
+    "email": "support@outrank.so",
+    "url": "https://seoforagent.com"
+  },
+  "homepage": "https://seoforagent.com",
+  "repository": "https://github.com/Outrank-SAS/seoforagent-plugin",
+  "license": "MIT",
+  "keywords": [
+    "seoforagent",
+    "seo for agent",
+    "seoforagent mcp"
+  ]
+}

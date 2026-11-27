@@ -1,0 +1,19 @@
+{
+  "name": "seoforagent",
+  "owner": {
+    "name": "Outrank SAS",
+    "email": "support@outrank.so"
+  },
+  "metadata": {
+    "description": "The SEOforAgent plugin for Claude Code."
+  },
+  "plugins": [
+    {
+      "name": "seoforagent",
+      "source": "./",
+      "description": "SEO data for coding agents: Google Search Console, keyword research, live Google results, rank tracking, backlink gaps and AI visibility checks, via the hosted SEOforAgent MCP server.",
+      "category": "productivity",
+      "homepage": "https://seoforagent.com"
+    }
+  ]
+}

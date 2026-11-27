@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "seoforagent": {
+      "type": "http",
+      "url": "https://seoforagent.com/mcp"
+    }
+  }
+}
